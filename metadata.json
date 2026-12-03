@@ -1,0 +1,6 @@
+{
+  "name": "Meteor Dash",
+  "description": "Game arkade 2D penuh aksi: kendalikan pesawat penjelajah, hindari hujan meteor dan drone pemburu, dan kumpulkan inti bintang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
